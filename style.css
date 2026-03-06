@@ -1,0 +1,25 @@
+div {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+p {
+  color: red;
+}
+
+.text {
+  color: blue;
+  width: 50%;
+}
+
+img {
+  width: 20%;
+}
+
+@media screen and (max-width: 992px) {
+  img {
+    width: 240px;
+  }
+}
