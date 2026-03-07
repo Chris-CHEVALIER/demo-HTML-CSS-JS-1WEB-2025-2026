@@ -1,13 +1,13 @@
-console.log('Hello World!')
+/* console.log('Hello World!')
 
 let firstName = 'Chris' // Chaine de caractères
 let lastName = 'CHEVALIER' // Chaine de caractères
 let age = 33 // Nombre
 let isTeacher = true
 
-/* console.log(
+console.log(
   'Bonjour ' + firstName + ' ' + lastName + '. Vous avez ' + age + ' ans.'
-) */
+)
 
 console.log(`Bonjour ${firstName} ${lastName}, vous avez ${age} ans.`)
 
@@ -20,3 +20,22 @@ if (speed > 50 && speed < 70) {
 } else {
   console.log('Tout est en ordre ! 👍🏻')
 }
+*/
+
+function euroToDollar (value) {
+  result = value / 0.86
+  return result.toFixed(2)
+}
+
+function substract(a, b) {
+    return a - b;
+}
+
+console.log("$" + euroToDollar(12))
+console.log("$" + euroToDollar(10))
+console.log("$" + euroToDollar(12000))
+
+
+console.log(substract(6, 3))
+console.log(substract(9, 2))
+console.log(substract(92, 158))
