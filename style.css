@@ -5,10 +5,6 @@ div {
   flex-wrap: wrap;
 }
 
-p {
-  color: red;
-}
-
 .text {
   color: blue;
   width: 50%;

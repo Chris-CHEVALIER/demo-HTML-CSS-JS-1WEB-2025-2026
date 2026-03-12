@@ -1,9 +1,9 @@
-/* console.log('Hello World!')
+console.log('Hello World!')
 
 let firstName = 'Chris' // Chaine de caractères
 let lastName = 'CHEVALIER' // Chaine de caractères
 let age = 33 // Nombre
-let isTeacher = true
+let isTeacher = true // Booléen 
 
 console.log(
   'Bonjour ' + firstName + ' ' + lastName + '. Vous avez ' + age + ' ans.'
@@ -20,7 +20,6 @@ if (speed > 50 && speed < 70) {
 } else {
   console.log('Tout est en ordre ! 👍🏻')
 }
-*/
 
 function euroToDollar (value) {
   result = value / 0.86
